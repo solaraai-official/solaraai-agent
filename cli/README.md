@@ -9,7 +9,7 @@ AI-generated b-roll pictures or clips and makes no AI music for it. The CLI uplo
 the edit, and exports the video once the person has seen it and said yes.
 
 ```bash
-npx -y solaraai --help      # nothing to install (Node.js 20 or newer)
+npx -y solaraai@0.6.1 --help      # nothing to install (Node.js 20 or newer)
 npm i -g solaraai           # or install it: the command is `solaraai`
 ```
 

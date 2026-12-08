@@ -62,7 +62,7 @@ jobs:
       - run: bun test
       - run: bun run build
 
-      # A prerelease goes out under `next`, so `npx -y solaraai` keeps the last release.
+      # A prerelease goes out under `next`, so `solaraai@latest` keeps the last release.
       - name: Publish
         env:
           PRERELEASE: ${{ github.event.release.prerelease }}
