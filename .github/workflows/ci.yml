@@ -64,3 +64,6 @@ jobs:
       # The marketplace, the plugin and the skill, as Claude Code reads them. --strict fails on the
       # warnings the runtime would tolerate.
       - run: npx -y @anthropic-ai/claude-code@2.1.310 plugin validate . --strict
+      # claude/ is the plugin submitted to Claude's directory: no finding of the directory's checks
+      # that this command runs.
+      - run: npx -y @anthropic-ai/claude-code@2.1.334 plugin validate claude --strict --profile directory

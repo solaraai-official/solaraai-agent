@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solaraai": {
+      "type": "http",
+      "url": "https://api.solaraai.com/mcp"
+    }
+  }
+}

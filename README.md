@@ -210,6 +210,7 @@ Videos can be in English or Hebrew.
 | [.claude-plugin][claude-plugin], [.mcp.json][claude-mcp] | The Claude Code plugin and marketplace: the MCP server and the skill |
 | [.cursor-plugin][cursor-plugin], [mcp.json][cursor-mcp] | The same plugin in Cursor's format |
 | [skills/solara-video][skill] | The skill: its `SKILL.md` teaches an agent to make a video with Solara AI, through the MCP server or the CLI |
+| [claude][claude-dir] | The plugin as submitted to Claude's directory: the MCP server and a skill that uses only its tools |
 | [cli][cli] | The source of the `solaraai` CLI, published to npm from here with provenance |
 
 The MCP server itself is hosted by Solara AI at `https://api.solaraai.com/mcp`; nothing runs on your
@@ -230,6 +231,7 @@ See [LICENSE][license].
 [claude-mcp]: https://github.com/solaraai-official/solaraai-agent/blob/main/.mcp.json
 [cursor-plugin]: https://github.com/solaraai-official/solaraai-agent/tree/main/.cursor-plugin
 [cursor-mcp]: https://github.com/solaraai-official/solaraai-agent/blob/main/mcp.json
+[claude-dir]: https://github.com/solaraai-official/solaraai-agent/tree/main/claude
 [cli]: https://github.com/solaraai-official/solaraai-agent/tree/main/cli
 [security]: https://github.com/solaraai-official/solaraai-agent/blob/main/SECURITY.md
 [maintainers]: https://github.com/solaraai-official/solaraai-agent/blob/main/MAINTAINERS.md

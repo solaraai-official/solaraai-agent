@@ -1,0 +1,19 @@
+{
+  "name": "solaraai",
+  "displayName": "Solara AI",
+  "version": "0.6.1",
+  "description": "Turn a talking-head recording into an edited, captioned short video with Solara AI. Adds the Solara AI connector (you sign in to Solara AI) and the solara-video skill, which guides Claude from upload to edit to export, and asks before it posts: you approve every post.",
+  "author": {
+    "name": "Solara AI",
+    "url": "https://solaraai.com"
+  },
+  "homepage": "https://solaraai.com/agents",
+  "repository": "https://github.com/solaraai-official/solaraai-agent",
+  "license": "MIT",
+  "keywords": ["video", "video-editing", "short-form", "captions", "social-media"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.solaraai.com/agents/claude",
+  "supportUrl": "https://solaraai.com/contact",
+  "privacyPolicyUrl": "https://solaraai.com/privacy-policy",
+  "termsOfServiceUrl": "https://solaraai.com/terms-of-service"
+}
