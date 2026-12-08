@@ -1,8 +1,8 @@
 {
   "name": "solaraai",
   "displayName": "Solara AI",
-  "version": "0.6.0",
-  "description": "Turn a talking-head recording into an edited, captioned short video with Solara AI. Adds the Solara AI MCP server (you sign in) and the solara-video skill, which runs the Solara AI CLI (npx -y solaraai) with an API key.",
+  "version": "0.6.1",
+  "description": "Turn a talking-head recording into an edited, captioned short video with Solara AI. Adds the Solara AI connector (you sign in to Solara AI) and the solara-video skill, which guides your agent from upload to edit to export, and asks before it posts: you approve every post.",
   "author": {
     "name": "Solara AI",
     "email": "contact@solaraai.com"

@@ -130,7 +130,7 @@ npm trust list solaraai
 ```bash
 grep '"version"' cli/package.json        # newer than 0.2.0, which npm already has (step 1)
 gh release create cli-v<version> --repo solaraai-official/solaraai-agent --target main \
-  --title "solaraai <version>" --notes "The Solara AI CLI: npx -y solaraai --help"
+  --title "solaraai <version>" --notes "The Solara AI CLI: npx -y solaraai@<version> --help"
 ```
 
 (Or **Releases → Draft a new release**, tag `cli-v<version>` on `main`, **Publish release**.)
@@ -162,7 +162,7 @@ workflow run.
    first and copies nothing when it finds an internal name. Merge once CI and Safety are green.
 3. `gh release create cli-v<version> --target main ...` and approve the `npm` deployment.
 
-A release marked as a pre-release publishes under the npm tag `next`, so `npx -y solaraai` keeps
+A release marked as a pre-release publishes under the npm tag `next`, so `solaraai@latest` stays
 the last full release. A failed run publishes nothing: fix the cause, delete the release and its
 tag, and release again (npm never accepts the same version twice).
 

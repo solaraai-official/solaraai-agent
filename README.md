@@ -29,14 +29,15 @@
 ## Install as a skill
 
 ```bash
-npx skills add solaraai-official/solaraai-agent --skill solara-video -g
-npx -y solaraai login      # Node.js 20 or newer, nothing to install
-npx -y solaraai --help     # every command
+npx skills@1.10.1 add solaraai-official/solaraai-agent --skill solara-video -g
+npx -y solaraai@0.6.1 login      # Node.js 20 or newer, nothing to install
+npx -y solaraai@0.6.1 --help     # every command
 ```
 
-The [`solara-video`][skill] skill teaches an agent that runs commands Solara AI's CLI, the npm package
-[`solaraai`](https://www.npmjs.com/package/solaraai). The CLI makes, edits and exports videos; it
-never posts. It never prints a key or a token.
+The [`solara-video`][skill] skill teaches an agent to make a video with Solara AI: through the MCP
+server's tools when it is connected (Claude's chat and Cowork, and any agent below), otherwise through
+Solara AI's CLI, the npm package [`solaraai`](https://www.npmjs.com/package/solaraai). The CLI makes,
+edits and exports videos; it never posts. It never prints a key or a token.
 
 ### Claude Code plugin
 
@@ -208,7 +209,7 @@ Videos can be in English or Hebrew.
 | --- | --- |
 | [.claude-plugin][claude-plugin], [.mcp.json][claude-mcp] | The Claude Code plugin and marketplace: the MCP server and the skill |
 | [.cursor-plugin][cursor-plugin], [mcp.json][cursor-mcp] | The same plugin in Cursor's format |
-| [skills/solara-video][skill] | The skill: its `SKILL.md` teaches an agent Solara AI's CLI |
+| [skills/solara-video][skill] | The skill: its `SKILL.md` teaches an agent to make a video with Solara AI, through the MCP server or the CLI |
 | [cli][cli] | The source of the `solaraai` CLI, published to npm from here with provenance |
 
 The MCP server itself is hosted by Solara AI at `https://api.solaraai.com/mcp`; nothing runs on your
