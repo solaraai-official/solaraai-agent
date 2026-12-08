@@ -181,6 +181,14 @@ when they differ, and an installed plugin picks up a changed skill or MCP file o
 number changes. CI runs `claude plugin validate . --strict` on the Claude Code manifests and the
 skill.
 
+`claude/` is the same plugin as it is submitted to Claude's directory (the portal's plugin folder is
+`claude`): its manifest, `.mcp.json`, `README.md`, `LICENSE` and a connector-only copy of the skill,
+nothing else. The directory lists only Markdown, text, JSON, YAML and images from an organization that
+isn't Verified, and refuses a plugin that runs a package or reads a credential from the person's
+machine, so the CLI stays out of it. Check it with
+`npx -y @anthropic-ai/claude-code@2.1.334 plugin validate claude --strict --profile directory`
+(no findings), and keep its `version` the same as the other two.
+
 The icon in `assets/` is the one the Solara AI MCP server itself shows
 (`https://app.solaraai.com/solara-connector-icon.svg` and `-512.png`): a black ring on a white
 rounded tile, readable on light and dark. Replace both files together if it changes.
