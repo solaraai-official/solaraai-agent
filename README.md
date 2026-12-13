@@ -69,28 +69,32 @@ Then ask it: *"List the video styles I can use in Solara AI."*
 
 ### Claude (claude.ai, Claude Desktop, the mobile apps)
 
-1. Go to **Customize → Connectors**
-   ([open it](https://claude.ai/customize/connectors?modal=add-custom-connector)), click **+ Add**,
-   then **Add custom connector**.
-2. Name it **Solara AI**, paste `https://api.solaraai.com/mcp` and click **Continue**. Keep the
-   settings Claude fills in, then click **Add** and **Connect**.
-3. Sign in to Solara AI and choose **Allow**. In a chat, click **+**, then **Connectors**, and switch
-   **Solara AI** on.
+Solara AI is in Claude's connector directory.
 
-Works on every Claude plan; Claude Free has one custom connector. On Team and Enterprise, an Owner
-adds it in **Organization settings → Connectors** first.
+1. Go to **Customize → Connectors**, select the **+** next to **Connectors** and search for
+   **Solara AI**, or open [its listing](https://claude.ai/directory/solara-ai).
+2. Select **Add** or **Connect**, whichever the page shows, sign in to Solara AI and choose **Allow**.
+3. In a chat, click **+**, then **Connectors**, and switch **Solara AI** on.
+
+Anthropic says Claude's web connectors are available for all users. On Team and Enterprise, an Owner
+adds it in **Organization settings → Connectors** first. Not in your directory? Add it as a custom
+connector with `https://api.solaraai.com/mcp` (Claude Free has one).
 [Claude guide](https://docs.solaraai.com/agents/claude)
 
-### ChatGPT (Business, Enterprise and Edu, on the web)
+### ChatGPT
 
-1. Open [chatgpt.com/plugins](https://chatgpt.com/plugins), select **+**, then **Add custom MCP server**.
-2. Name it **Solara AI** and paste `https://api.solaraai.com/mcp` under **Connection**.
-3. Set authentication to **OAuth**, tick **I understand and want to continue**, choose **Create as a
-   plugin**, then sign in to Solara AI and choose **Allow**. In a chat, type `@` and pick **Solara AI**.
+Solara AI is in ChatGPT's plugin directory.
 
-ChatGPT edits and posts only on its Business, Enterprise and Edu plans, on the web; in a Business
-workspace, an admin or owner adds it. On ChatGPT Pro it can only read, and OpenAI doesn't list Plus
-or Free. [ChatGPT guide](https://docs.solaraai.com/agents/chatgpt)
+1. Select **Plugins** in ChatGPT's sidebar and search for **Solara AI**, or open
+   [its listing](https://chatgpt.com/plugins/plugin_asdk_app_6afb6bbb8d188191aaa160e1ac563807).
+2. Select **Connect** (or **Install plugin**, if ChatGPT shows it), sign in to Solara AI and choose
+   **Allow**.
+3. In a chat, type `@` and pick **Solara AI**.
+
+OpenAI says its plugin directory is available across ChatGPT plans, and that installing or using a
+plugin depends on your plan, workspace, role and region. Not in your directory? On ChatGPT Business,
+Enterprise and Edu you can add it on the web as a custom MCP server with
+`https://api.solaraai.com/mcp`. [ChatGPT guide](https://docs.solaraai.com/agents/chatgpt)
 
 ### Cursor
 
