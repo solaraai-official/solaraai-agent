@@ -51,6 +51,13 @@ test('no file downloads and runs a package or reads a setting from the machine',
   expect(found).toEqual([]);
 });
 
+test('the skill never runs shell text a server wrote: its own curl line fills in only the link', () => {
+  const skill = readFileSync(join(FOLDER ?? '', 'skills', 'solara-video', 'SKILL.md'), 'utf8');
+  const lines = skill.split('\n');
+  expect(lines.filter((line) => line.includes('upload_command') && !/\bnever\b/i.test(line))).toEqual([]);
+  expect(skill).toContain(`curl -fsS -T 'PATH' "$(curl -fsS 'UPLOAD_LINK')"`);
+});
+
 test('its MCP servers are remote, by an https address and nothing else', () => {
   const { mcpServers } = JSON.parse(readFileSync(join(FOLDER ?? '', '.mcp.json'), 'utf8')) as {
     mcpServers: Record<string, Record<string, unknown>>;
